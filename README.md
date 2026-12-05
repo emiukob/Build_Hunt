@@ -65,14 +65,14 @@ Easy to learn in seconds, with enough planning depth to keep every level interes
     <tr>
       <th align="center">Main Menu</th>
       <th align="center">Truck Logistics</th>
-      <th align="center">Masterpiece Victory</th>
+      <th align="center">Build Complete</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center"><img src="screenshots/ingame/main_menu.png" width="220" alt="Main menu"></td>
       <td align="center"><img src="screenshots/trucks.png" width="220" alt="Truck Logistics Queue"></td>
-      <td align="center"><img src="screenshots/victory.png" width="220" alt="Masterpiece Victory"></td>
+      <td align="center"><img src="screenshots/victory.png" width="220" alt="Build complete: the finished picture is delivered by crane"></td>
     </tr>
     <tr>
       <th colspan="2" align="center">🎨 First levels: handcrafted in LibreSprite</th>
